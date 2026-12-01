@@ -1,0 +1,28 @@
+{
+  "documents": {
+    "docs/atlas-dispatch.md": "# Atlas dispatch repair\nFor a stalled ingestion alert, first inspect the dispatcher and its retry lane. The recovery owner may pause publishing while the dispatch lane is stuck. This dispatcher playbook does not repair a failed data partition. ST-18 applies to dispatch timers only.",
+    "docs/atlas-backup-copy.md": "# Atlas archive replication\nCopy the backup from the archive to a second staging bucket. A checksum comparison verifies the archive copy. The verification runs without restoring the data or approving the production cutover.",
+    "docs/atlas-replay-appendix.md": "# Atlas acknowledgement appendix\nThe spillover queue can postpone a delayed ingestion notification. Atlas records the alert acknowledgement time in the incident handover. Worker ownership is separate from qualification of a failed partition for replay.",
+    "docs/cedar-canary-overview.md": "# Cedar canary overview\nThe canary is the first destination for application releases and TLS changes. Keep the former deployment image available in the release registry. These overview notes refer readers to the release and certificate procedures for numeric rollback limits.",
+    "docs/cedar-certificate-audit.md": "# Cedar certificate inventory audit\nScan the expiration date and issuer every day. The inventory job checks the TLS certificate chain after key vault updates. Report metadata defects to Runtime Platform. A canary runs the health probe in a non-production environment.",
+    "docs/beacon-datastore.md": "# Beacon primary datastore repair\nConfirm dashboard record staleness by comparing replicas with the primary datastore. Use the tenant key to find rows in the data repair ledger. Refresh the primary record before declaring a data repair complete.",
+    "docs/beacon-diagnostics.md": "# Beacon synthetic error test\nDuring alert exercises, dashboard failures page a simulation channel. The error budget alert example uses a ten-minute counter. Use BC-16 for real escalation ownership and BC-22 for stale cache repairs.",
+    "docs/delta-worker-decommission.txt": "Delta backlog end-of-life procedure. Worker decommission is permitted when pending jobs are below 500. Do not increase capacity during a decommission; ownership transfers to the lifecycle engineer.",
+    "docs/network-noise.txt": "This packet-loss practice quiz contains five percent and regional monitor as distractors. The exercise describes cellular simulator settings. Refer to the network triage procedure for a real connectivity escalation.",
+    "docs/operation-drill.md": "# Incident bridge rehearsal\nThe training bridge opens after 20 minutes in the simulated SEV1 scenario. The incident commander watches the facilitator. Use the live severity policy for real incident response."
+  },
+  "queries": [
+    {"id":"rank-01","question":"Which Atlas recovery procedure preserves the original deduplication identifier when replaying a failed partition?","service":"atlas","sources":["docs/atlas-replay.md"]},
+    {"id":"rank-02","question":"Where is the prior certificate retained for a full day after a canary rollout?","service":null,"sources":["docs/cedar-certificate.md"]},
+    {"id":"rank-03","question":"Which runbook tells responders to restore a verified Atlas backup to a staging database before production cutover?","service":"atlas","sources":["docs/atlas-restore.md"]},
+    {"id":"rank-04","question":"Where is DL-09 documented?","service":null,"sources":["docs/delta-capacity.md"]},
+    {"id":"rank-05","question":"Which procedure scales Delta workers after 500 pending jobs and stops if downstream pressure rises?","service":"delta","sources":["docs/delta-capacity.md"]},
+    {"id":"rank-06","question":"Which two Cedar runbooks describe canary health, traffic shifting, and rollback?","service":"cedar","sources":["docs/cedar-certificate.md","docs/cedar-deploy.md"]},
+    {"id":"rank-07","question":"Which source tells how to invalidate a tenant cache and observe the stale-read counter?","service":null,"sources":["docs/beacon-cache.txt"]},
+    {"id":"rank-08","question":"Which Beacon source tells whom to page for an actual error budget alert?","service":"beacon","sources":["docs/beacon-alerts.md"]},
+    {"id":"rank-09","question":"Where is the regional monitor and five-percent packet-loss threshold for a live network ticket?","service":null,"sources":["docs/network-triage.pdf"]},
+    {"id":"rank-10","question":"For a real SEV1, who leads the response and when should the incident bridge open?","service":null,"sources":["docs/severity.json"]},
+    {"id":"rank-11","question":"Which documents cover Beacon stale data repair and the dashboard error budget alert?","service":"beacon","sources":["docs/beacon-cache.txt","docs/beacon-alerts.md"]},
+    {"id":"rank-12","question":"Where should operators check the high-water mark of the last durably recorded block before reprocessing a failed shard?","service":null,"sources":["docs/atlas-replay.md"]}
+  ]
+}

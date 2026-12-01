@@ -1,0 +1,66 @@
+{
+  "validation_date": "2026-12-02",
+  "platform": "Windows",
+  "python": "3.12.10",
+  "offline": {
+    "passed": 71,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "duration_seconds": 51.39,
+    "live_tests_deselected": 19,
+    "package_line_coverage_percent": 77.84,
+    "coverage_excludes_cli_subprocess": true,
+    "warnings": 1
+  },
+  "local_spark": {
+    "version": "4.0.5",
+    "sql_smoke": "passed",
+    "delta_write": "blocked_missing_windows_hadoop_native_helpers"
+  },
+  "local_delta_rs": {
+    "version": "1.5.0",
+    "cdf_rows_inserted": 2,
+    "cdf_rows_deleted": 2,
+    "repeat_row_changes": 0
+  },
+  "databricks_readonly": {
+    "passed": 8,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 11,
+    "duration_seconds": 46.44,
+    "account_tier_probe_http": 400,
+    "edition": "unconfirmed"
+  },
+  "streamlit": {
+    "interaction": "passed",
+    "loopback_health": "passed",
+    "html_response": "passed"
+  },
+  "tooling": {
+    "ruff": "passed",
+    "wheel": "passed",
+    "dependency_compatibility": "passed",
+    "gitleaks": {
+      "version": "8.30.0",
+      "findings": 0
+    },
+    "pip_audit": {
+      "version": "2.10.1",
+      "locked_pins_checked": 118,
+      "advisories": 0
+    }
+  },
+  "mlflow_local": {
+    "evaluation_runs": 1,
+    "persisted_traces": 32,
+    "evaluation_artifact_available": true
+  },
+  "cloud_workload": {
+    "aws_default_identity": "InvalidClientTokenId",
+    "aws_named_login": "expired_cached_console_session",
+    "databricks_workload": "pending_tier_confirmation_and_explicit_approval",
+    "aws_prefix": "pending_login_refresh_and_bucket_approval"
+  }
+}

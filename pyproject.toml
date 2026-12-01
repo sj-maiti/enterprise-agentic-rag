@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "enterprise-agentic-rag"
+version = "1.0.0"
+description = "Cited operational knowledge and bounded analytics over synthetic enterprise data"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pypdf>=6,<7",
+    "python-dotenv>=1,<2",
+    "reportlab>=4,<5",
+    "scikit-learn>=1.6,<2",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.45,<2"]
+cloud = ["boto3[crt]>=1.41,<2", "databricks-sdk>=0.60,<1", "httpx>=0.28,<1"]
+observability = ["mlflow>=3.6,<4"]
+
+[project.scripts]
+enterprise-rag = "enterprise_rag.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.12,<1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/enterprise_rag"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+markers = [
+    "integration: offline integration checks",
+    "e2e: public application entry point checks",
+    "cloud: live tests requiring explicit cloud configuration",
+]

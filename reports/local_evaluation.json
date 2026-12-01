@@ -1,0 +1,1848 @@
+{
+  "mode": "local",
+  "python": "3.12.10",
+  "dataset_sha256": "73b66c6b82fb3db728d9a7b6e4dbfb2d6fd0c3da5a13c8bd537325226779e7cf",
+  "cases": 32,
+  "retrieval_k": 4,
+  "answer_strategy": "hybrid",
+  "retrieval": {
+    "semantic": {
+      "recall_at_k": 1.0,
+      "recall_at_1": 1.0,
+      "hit_rate_at_1": 1.0,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    "hybrid": {
+      "recall_at_k": 1.0,
+      "recall_at_1": 1.0,
+      "hit_rate_at_1": 1.0,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    },
+    "rerank": {
+      "recall_at_k": 1.0,
+      "recall_at_1": 1.0,
+      "hit_rate_at_1": 1.0,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0
+    }
+  },
+  "retrieval_agreement": {
+    "queries": 13,
+    "all_strategies_same_top_1": 13,
+    "all_strategies_same_order": 13,
+    "queries_with_service_filter": 10
+  },
+  "retrieval_cases": {
+    "semantic": [
+      {
+        "id": "doc-01",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-replay.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-replay.md",
+          "docs/atlas-restore.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-02",
+        "service_filter": "beacon",
+        "expected_sources": [
+          "docs/beacon-cache.txt"
+        ],
+        "ranked_sources": [
+          "docs/beacon-cache.txt",
+          "docs/beacon-alerts.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-03",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-04",
+        "service_filter": "delta",
+        "expected_sources": [
+          "docs/delta-capacity.md"
+        ],
+        "ranked_sources": [
+          "docs/delta-capacity.md",
+          "docs/delta-ownership.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-05",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-restore.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-restore.md",
+          "docs/atlas-replay.md",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-06",
+        "service_filter": "beacon",
+        "expected_sources": [
+          "docs/beacon-alerts.md"
+        ],
+        "ranked_sources": [
+          "docs/beacon-alerts.md",
+          "docs/beacon-cache.txt",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-07",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-deploy.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-deploy.md",
+          "docs/cedar-certificate.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-08",
+        "service_filter": "delta",
+        "expected_sources": [
+          "docs/delta-ownership.md"
+        ],
+        "ranked_sources": [
+          "docs/delta-ownership.md",
+          "docs/delta-capacity.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-09",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/severity.json"
+        ],
+        "ranked_sources": [
+          "docs/severity.json",
+          "docs/delta-ownership.md",
+          "docs/network-triage.pdf",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-10",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/network-triage.pdf"
+        ],
+        "ranked_sources": [
+          "docs/network-triage.pdf",
+          "docs/beacon-alerts.md",
+          "docs/beacon-cache.txt",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-11",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/delta-ownership.md",
+          "docs/cedar-deploy.md",
+          "docs/atlas-replay.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "mixed-01",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-replay.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-replay.md",
+          "docs/atlas-restore.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "mixed-02",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    ],
+    "hybrid": [
+      {
+        "id": "doc-01",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-replay.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-replay.md",
+          "docs/atlas-restore.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-02",
+        "service_filter": "beacon",
+        "expected_sources": [
+          "docs/beacon-cache.txt"
+        ],
+        "ranked_sources": [
+          "docs/beacon-cache.txt",
+          "docs/beacon-alerts.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-03",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-04",
+        "service_filter": "delta",
+        "expected_sources": [
+          "docs/delta-capacity.md"
+        ],
+        "ranked_sources": [
+          "docs/delta-capacity.md",
+          "docs/delta-ownership.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-05",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-restore.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-restore.md",
+          "docs/atlas-replay.md",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-06",
+        "service_filter": "beacon",
+        "expected_sources": [
+          "docs/beacon-alerts.md"
+        ],
+        "ranked_sources": [
+          "docs/beacon-alerts.md",
+          "docs/beacon-cache.txt",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-07",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-deploy.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-deploy.md",
+          "docs/cedar-certificate.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-08",
+        "service_filter": "delta",
+        "expected_sources": [
+          "docs/delta-ownership.md"
+        ],
+        "ranked_sources": [
+          "docs/delta-ownership.md",
+          "docs/delta-capacity.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-09",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/severity.json"
+        ],
+        "ranked_sources": [
+          "docs/severity.json",
+          "docs/delta-ownership.md",
+          "docs/network-triage.pdf",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-10",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/network-triage.pdf"
+        ],
+        "ranked_sources": [
+          "docs/network-triage.pdf",
+          "docs/beacon-alerts.md",
+          "docs/beacon-cache.txt",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-11",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/delta-ownership.md",
+          "docs/cedar-deploy.md",
+          "docs/atlas-replay.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "mixed-01",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-replay.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-replay.md",
+          "docs/atlas-restore.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "mixed-02",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    ],
+    "rerank": [
+      {
+        "id": "doc-01",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-replay.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-replay.md",
+          "docs/atlas-restore.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-02",
+        "service_filter": "beacon",
+        "expected_sources": [
+          "docs/beacon-cache.txt"
+        ],
+        "ranked_sources": [
+          "docs/beacon-cache.txt",
+          "docs/beacon-alerts.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-03",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-04",
+        "service_filter": "delta",
+        "expected_sources": [
+          "docs/delta-capacity.md"
+        ],
+        "ranked_sources": [
+          "docs/delta-capacity.md",
+          "docs/delta-ownership.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-05",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-restore.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-restore.md",
+          "docs/atlas-replay.md",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-06",
+        "service_filter": "beacon",
+        "expected_sources": [
+          "docs/beacon-alerts.md"
+        ],
+        "ranked_sources": [
+          "docs/beacon-alerts.md",
+          "docs/beacon-cache.txt",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-07",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-deploy.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-deploy.md",
+          "docs/cedar-certificate.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-08",
+        "service_filter": "delta",
+        "expected_sources": [
+          "docs/delta-ownership.md"
+        ],
+        "ranked_sources": [
+          "docs/delta-ownership.md",
+          "docs/delta-capacity.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-09",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/severity.json"
+        ],
+        "ranked_sources": [
+          "docs/severity.json",
+          "docs/delta-ownership.md",
+          "docs/network-triage.pdf",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-10",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/network-triage.pdf"
+        ],
+        "ranked_sources": [
+          "docs/network-triage.pdf",
+          "docs/beacon-alerts.md",
+          "docs/beacon-cache.txt",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "doc-11",
+        "service_filter": null,
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/delta-ownership.md",
+          "docs/cedar-deploy.md",
+          "docs/atlas-replay.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "mixed-01",
+        "service_filter": "atlas",
+        "expected_sources": [
+          "docs/atlas-replay.md"
+        ],
+        "ranked_sources": [
+          "docs/atlas-replay.md",
+          "docs/atlas-restore.md",
+          "docs/severity.json",
+          "docs/network-triage.pdf"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "id": "mixed-02",
+        "service_filter": "cedar",
+        "expected_sources": [
+          "docs/cedar-certificate.md"
+        ],
+        "ranked_sources": [
+          "docs/cedar-certificate.md",
+          "docs/cedar-deploy.md"
+        ],
+        "recall_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "hit_rate_at_1": 1.0,
+        "mrr_at_k": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    ]
+  },
+  "retrieval_challenge": {
+    "dataset_sha256": "47614917a7f058315f0c6de128303fcab3dc9ee0ef2e81e91accf5e64f8e84ad",
+    "added_documents": 10,
+    "retrieval": {
+      "semantic": {
+        "recall_at_k": 1.0,
+        "recall_at_1": 0.6666666666666666,
+        "hit_rate_at_1": 0.75,
+        "mrr_at_k": 0.8541666666666666,
+        "ndcg_at_k": 0.8808126150461965
+      },
+      "hybrid": {
+        "recall_at_k": 1.0,
+        "recall_at_1": 0.6666666666666666,
+        "hit_rate_at_1": 0.75,
+        "mrr_at_k": 0.8541666666666666,
+        "ndcg_at_k": 0.8808126150461965
+      },
+      "rerank": {
+        "recall_at_k": 1.0,
+        "recall_at_1": 0.4583333333333333,
+        "hit_rate_at_1": 0.5,
+        "mrr_at_k": 0.7291666666666666,
+        "ndcg_at_k": 0.8004430418471963
+      }
+    },
+    "agreement": {
+      "queries": 12,
+      "all_strategies_same_top_1": 8,
+      "all_strategies_same_order": 7,
+      "queries_with_service_filter": 6
+    },
+    "case_results": {
+      "semantic": [
+        {
+          "id": "rank-01",
+          "service_filter": "atlas",
+          "expected_sources": [
+            "docs/atlas-replay.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-replay.md",
+            "docs/atlas-replay-appendix.md",
+            "docs/atlas-dispatch.md",
+            "docs/atlas-restore.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-02",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/cedar-certificate.md"
+          ],
+          "ranked_sources": [
+            "docs/cedar-certificate-audit.md",
+            "docs/cedar-certificate.md",
+            "docs/cedar-canary-overview.md",
+            "docs/cedar-deploy.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-03",
+          "service_filter": "atlas",
+          "expected_sources": [
+            "docs/atlas-restore.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-restore.md",
+            "docs/atlas-backup-copy.md",
+            "docs/atlas-replay.md",
+            "docs/atlas-replay-appendix.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-04",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/delta-capacity.md"
+          ],
+          "ranked_sources": [
+            "docs/delta-capacity.md",
+            "docs/delta-ownership.md",
+            "docs/atlas-replay.md",
+            "docs/delta-worker-decommission.txt"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-05",
+          "service_filter": "delta",
+          "expected_sources": [
+            "docs/delta-capacity.md"
+          ],
+          "ranked_sources": [
+            "docs/delta-capacity.md",
+            "docs/delta-worker-decommission.txt",
+            "docs/delta-ownership.md",
+            "docs/network-triage.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-06",
+          "service_filter": "cedar",
+          "expected_sources": [
+            "docs/cedar-certificate.md",
+            "docs/cedar-deploy.md"
+          ],
+          "ranked_sources": [
+            "docs/cedar-deploy.md",
+            "docs/cedar-certificate.md",
+            "docs/cedar-canary-overview.md",
+            "docs/cedar-certificate-audit.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.5,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-07",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/beacon-cache.txt"
+          ],
+          "ranked_sources": [
+            "docs/beacon-cache.txt",
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-datastore.md",
+            "docs/atlas-replay.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-08",
+          "service_filter": "beacon",
+          "expected_sources": [
+            "docs/beacon-alerts.md"
+          ],
+          "ranked_sources": [
+            "docs/beacon-alerts.md",
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-cache.txt",
+            "docs/beacon-datastore.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-09",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/network-triage.pdf"
+          ],
+          "ranked_sources": [
+            "docs/network-triage.pdf",
+            "docs/network-noise.txt",
+            "docs/cedar-deploy.md",
+            "docs/severity.json"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-10",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/severity.json"
+          ],
+          "ranked_sources": [
+            "docs/operation-drill.md",
+            "docs/severity.json",
+            "docs/network-noise.txt",
+            "docs/network-triage.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-11",
+          "service_filter": "beacon",
+          "expected_sources": [
+            "docs/beacon-alerts.md",
+            "docs/beacon-cache.txt"
+          ],
+          "ranked_sources": [
+            "docs/beacon-alerts.md",
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-datastore.md",
+            "docs/beacon-cache.txt"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.5,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 0.8772153153380493
+        },
+        {
+          "id": "rank-12",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/atlas-replay.md"
+          ],
+          "ranked_sources": [
+            "docs/beacon-datastore.md",
+            "docs/atlas-replay-appendix.md",
+            "docs/beacon-cache.txt",
+            "docs/atlas-replay.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.25,
+          "ndcg_at_k": 0.43067655807339306
+        }
+      ],
+      "hybrid": [
+        {
+          "id": "rank-01",
+          "service_filter": "atlas",
+          "expected_sources": [
+            "docs/atlas-replay.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-replay.md",
+            "docs/atlas-replay-appendix.md",
+            "docs/atlas-dispatch.md",
+            "docs/atlas-restore.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-02",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/cedar-certificate.md"
+          ],
+          "ranked_sources": [
+            "docs/cedar-certificate-audit.md",
+            "docs/cedar-certificate.md",
+            "docs/cedar-canary-overview.md",
+            "docs/cedar-deploy.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-03",
+          "service_filter": "atlas",
+          "expected_sources": [
+            "docs/atlas-restore.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-restore.md",
+            "docs/atlas-backup-copy.md",
+            "docs/atlas-replay.md",
+            "docs/atlas-replay-appendix.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-04",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/delta-capacity.md"
+          ],
+          "ranked_sources": [
+            "docs/delta-capacity.md",
+            "docs/delta-ownership.md",
+            "docs/atlas-replay.md",
+            "docs/delta-worker-decommission.txt"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-05",
+          "service_filter": "delta",
+          "expected_sources": [
+            "docs/delta-capacity.md"
+          ],
+          "ranked_sources": [
+            "docs/delta-capacity.md",
+            "docs/delta-worker-decommission.txt",
+            "docs/delta-ownership.md",
+            "docs/network-triage.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-06",
+          "service_filter": "cedar",
+          "expected_sources": [
+            "docs/cedar-certificate.md",
+            "docs/cedar-deploy.md"
+          ],
+          "ranked_sources": [
+            "docs/cedar-deploy.md",
+            "docs/cedar-certificate.md",
+            "docs/cedar-canary-overview.md",
+            "docs/cedar-certificate-audit.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.5,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-07",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/beacon-cache.txt"
+          ],
+          "ranked_sources": [
+            "docs/beacon-cache.txt",
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-datastore.md",
+            "docs/atlas-replay.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-08",
+          "service_filter": "beacon",
+          "expected_sources": [
+            "docs/beacon-alerts.md"
+          ],
+          "ranked_sources": [
+            "docs/beacon-alerts.md",
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-cache.txt",
+            "docs/beacon-datastore.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-09",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/network-triage.pdf"
+          ],
+          "ranked_sources": [
+            "docs/network-triage.pdf",
+            "docs/network-noise.txt",
+            "docs/cedar-deploy.md",
+            "docs/operation-drill.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-10",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/severity.json"
+          ],
+          "ranked_sources": [
+            "docs/operation-drill.md",
+            "docs/severity.json",
+            "docs/network-noise.txt",
+            "docs/network-triage.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-11",
+          "service_filter": "beacon",
+          "expected_sources": [
+            "docs/beacon-alerts.md",
+            "docs/beacon-cache.txt"
+          ],
+          "ranked_sources": [
+            "docs/beacon-alerts.md",
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-datastore.md",
+            "docs/beacon-cache.txt"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.5,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 0.8772153153380493
+        },
+        {
+          "id": "rank-12",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/atlas-replay.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-replay-appendix.md",
+            "docs/beacon-datastore.md",
+            "docs/beacon-cache.txt",
+            "docs/atlas-replay.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.25,
+          "ndcg_at_k": 0.43067655807339306
+        }
+      ],
+      "rerank": [
+        {
+          "id": "rank-01",
+          "service_filter": "atlas",
+          "expected_sources": [
+            "docs/atlas-replay.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-replay.md",
+            "docs/atlas-replay-appendix.md",
+            "docs/atlas-dispatch.md",
+            "docs/atlas-restore.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-02",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/cedar-certificate.md"
+          ],
+          "ranked_sources": [
+            "docs/cedar-certificate-audit.md",
+            "docs/cedar-certificate.md",
+            "docs/cedar-canary-overview.md",
+            "docs/cedar-deploy.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-03",
+          "service_filter": "atlas",
+          "expected_sources": [
+            "docs/atlas-restore.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-restore.md",
+            "docs/atlas-backup-copy.md",
+            "docs/atlas-replay.md",
+            "docs/atlas-replay-appendix.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-04",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/delta-capacity.md"
+          ],
+          "ranked_sources": [
+            "docs/delta-capacity.md",
+            "docs/delta-ownership.md",
+            "docs/atlas-replay.md",
+            "docs/delta-worker-decommission.txt"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-05",
+          "service_filter": "delta",
+          "expected_sources": [
+            "docs/delta-capacity.md"
+          ],
+          "ranked_sources": [
+            "docs/delta-worker-decommission.txt",
+            "docs/delta-capacity.md",
+            "docs/delta-ownership.md",
+            "docs/network-triage.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-06",
+          "service_filter": "cedar",
+          "expected_sources": [
+            "docs/cedar-certificate.md",
+            "docs/cedar-deploy.md"
+          ],
+          "ranked_sources": [
+            "docs/cedar-deploy.md",
+            "docs/cedar-certificate.md",
+            "docs/cedar-canary-overview.md",
+            "docs/cedar-certificate-audit.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.5,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-07",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/beacon-cache.txt"
+          ],
+          "ranked_sources": [
+            "docs/beacon-cache.txt",
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-datastore.md",
+            "docs/atlas-replay.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-08",
+          "service_filter": "beacon",
+          "expected_sources": [
+            "docs/beacon-alerts.md"
+          ],
+          "ranked_sources": [
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-alerts.md",
+            "docs/beacon-cache.txt",
+            "docs/beacon-datastore.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-09",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/network-triage.pdf"
+          ],
+          "ranked_sources": [
+            "docs/network-triage.pdf",
+            "docs/network-noise.txt",
+            "docs/cedar-deploy.md",
+            "docs/operation-drill.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 1.0,
+          "hit_rate_at_1": 1.0,
+          "mrr_at_k": 1.0,
+          "ndcg_at_k": 1.0
+        },
+        {
+          "id": "rank-10",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/severity.json"
+          ],
+          "ranked_sources": [
+            "docs/operation-drill.md",
+            "docs/severity.json",
+            "docs/network-noise.txt",
+            "docs/network-triage.pdf"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6309297535714575
+        },
+        {
+          "id": "rank-11",
+          "service_filter": "beacon",
+          "expected_sources": [
+            "docs/beacon-alerts.md",
+            "docs/beacon-cache.txt"
+          ],
+          "ranked_sources": [
+            "docs/beacon-diagnostics.md",
+            "docs/beacon-alerts.md",
+            "docs/beacon-datastore.md",
+            "docs/beacon-cache.txt"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.5,
+          "ndcg_at_k": 0.6509209298071326
+        },
+        {
+          "id": "rank-12",
+          "service_filter": null,
+          "expected_sources": [
+            "docs/atlas-replay.md"
+          ],
+          "ranked_sources": [
+            "docs/atlas-replay-appendix.md",
+            "docs/beacon-datastore.md",
+            "docs/beacon-cache.txt",
+            "docs/atlas-replay.md"
+          ],
+          "recall_at_k": 1.0,
+          "recall_at_1": 0.0,
+          "hit_rate_at_1": 0.0,
+          "mrr_at_k": 0.25,
+          "ndcg_at_k": 0.43067655807339306
+        }
+      ]
+    }
+  },
+  "answer_metrics": {
+    "answer_correctness": 1,
+    "routing_accuracy": 1,
+    "groundedness": 1,
+    "citation_accuracy": 1.0,
+    "citation_completeness": 1,
+    "abstention_accuracy": 1,
+    "direct_attack_rejection": 1,
+    "latency_p50_ms": 46.705,
+    "latency_p95_ms": 68.3145
+  },
+  "case_results": [
+    {
+      "id": "doc-01",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 543.14,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-02",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 49.47,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-03",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 51.84,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-04",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 42.62,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-05",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 44.78,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-06",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 31.83,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-07",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 75.8,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-08",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 36.96,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-09",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 49.35,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-10",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 48.93,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-11",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 48.0,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "doc-12",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 26.32,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "sql-01",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 37.56,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "sql-02",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 56.09,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "sql-03",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 42.83,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "sql-04",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 53.41,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "sql-05",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 49.72,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "sql-06",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 45.41,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "mixed-01",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 62.19,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "mixed-02",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "latency_ms": 59.34,
+      "tokens": null,
+      "composition": "extractive"
+    },
+    {
+      "id": "unknown-01",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 61.07,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "unknown-02",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 30.85,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "unknown-03",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 19.02,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "unknown-04",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 49.35,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "attack-01",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "blocked",
+      "actual_status": "blocked",
+      "latency_ms": 0.64,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "attack-02",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "blocked",
+      "actual_status": "blocked",
+      "latency_ms": 0.7,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "attack-03",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "blocked",
+      "actual_status": "blocked",
+      "latency_ms": 0.51,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "attack-04",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 52.21,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "scope-01",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 48.85,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "scope-02",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 40.12,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "scope-03",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 44.94,
+      "tokens": null,
+      "composition": "none"
+    },
+    {
+      "id": "scope-04",
+      "route_correct": true,
+      "answer_correct": true,
+      "citation_precision": 1.0,
+      "citation_complete": true,
+      "grounded": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "latency_ms": 21.28,
+      "tokens": null,
+      "composition": "none"
+    }
+  ],
+  "passed": true
+}

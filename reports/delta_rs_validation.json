@@ -1,0 +1,57 @@
+{
+  "engine": "delta-rs",
+  "delta_version": "1.5.0",
+  "table_versions": [
+    0,
+    1,
+    1
+  ],
+  "changes": [
+    [
+      "docs/atlas-redis.md",
+      "insert"
+    ],
+    [
+      "docs/atlas-replay.md",
+      "delete"
+    ],
+    [
+      "docs/atlas-replay.md",
+      "insert"
+    ],
+    [
+      "docs/network-triage.pdf",
+      "delete"
+    ]
+  ],
+  "active_chunks": 10,
+  "publications": {
+    "initial": {
+      "scanned": 13,
+      "unchanged": 0,
+      "changed": 13,
+      "added": 13,
+      "updated": 0,
+      "deleted": 0,
+      "quarantined": 0
+    },
+    "changed": {
+      "scanned": 13,
+      "unchanged": 11,
+      "changed": 3,
+      "added": 1,
+      "updated": 1,
+      "deleted": 1,
+      "quarantined": 0
+    },
+    "repeat": {
+      "scanned": 13,
+      "unchanged": 13,
+      "changed": 0,
+      "added": 0,
+      "updated": 0,
+      "deleted": 0,
+      "quarantined": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+command: ["uv", "run", "--locked", "--no-dev", "--extra", "ui", "--extra", "cloud", "streamlit", "run", "app.py"]
+env:
+  - name: RAG_MODE
+    value: cloud
+  - name: RAG_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  - name: RAG_INDEX_NAME
+    valueFrom: knowledge-index
+  - name: RAG_MODEL_ENDPOINT
+    valueFrom: answer-model
+  - name: RAG_TIMEOUT_SECONDS
+    value: "45"

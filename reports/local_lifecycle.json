@@ -1,0 +1,58 @@
+{
+  "backend": "sqlite",
+  "runs": {
+    "initial": {
+      "scanned": 13,
+      "unchanged": 0,
+      "changed": 13,
+      "added": 13,
+      "updated": 0,
+      "deleted": 0,
+      "quarantined": 0
+    },
+    "addition": {
+      "scanned": 14,
+      "unchanged": 13,
+      "changed": 1,
+      "added": 1,
+      "updated": 0,
+      "deleted": 0,
+      "quarantined": 0
+    },
+    "modification": {
+      "scanned": 14,
+      "unchanged": 13,
+      "changed": 1,
+      "added": 0,
+      "updated": 1,
+      "deleted": 0,
+      "quarantined": 0
+    },
+    "deletion": {
+      "scanned": 13,
+      "unchanged": 13,
+      "changed": 1,
+      "added": 0,
+      "updated": 0,
+      "deleted": 1,
+      "quarantined": 0
+    },
+    "rerun": {
+      "scanned": 13,
+      "unchanged": 13,
+      "changed": 0,
+      "added": 0,
+      "updated": 0,
+      "deleted": 0,
+      "quarantined": 0
+    }
+  },
+  "retrieval": {
+    "deleted_source_before": "docs/network-triage.pdf",
+    "deleted_source_after": "abstained",
+    "added_source": "docs/atlas-redis.md",
+    "updated_source": "docs/atlas-replay.md",
+    "updated_version": 2,
+    "reuse_same_retriever": true
+  }
+}
